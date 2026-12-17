@@ -61,7 +61,8 @@ Copyright (c) 2026 kiosq911. All rights reserved.
 
 ■ 5. その他
 
-  5.1. 本ソフトは通信を行いません。
+  5.1. 本ソフトは本ツールの更新以外では通信を行いません（⚙ 設定の
+       ［新しい版を確かめる］を押したときだけ、GitHub の公開ページを読みます）。
        開発者や第三者へ利用者の情報を収集・送信することはありません。
 
   5.2. 本条件は予告なく変更されることがあります。
@@ -125,8 +126,10 @@ following terms. In case of any discrepancy, the Japanese text above prevails.
 
 5. MISCELLANEOUS
 
-  5.1. The Software performs no network communication. It does not collect
-       or transmit any user information to the author or any third party.
+  5.1. The Software performs no network communication other than updating
+       itself (only when you press [Check for a new version] in Settings,
+       it reads GitHub's public pages). It does not collect or transmit any
+       user information to the author or any third party.
 
   5.2. These terms may change without notice. Revised terms apply to versions
        distributed after the revision.
